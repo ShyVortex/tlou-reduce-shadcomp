@@ -38,7 +38,7 @@ The mod can be downloaded from either of the following platforms:
 
 | Status | Version | Release |
 | :----- | :------ | :------- |
-| 🟢 Stable | 1.9.0 | [Download](https://github.com/ShyVortex/tlou-reduce-shadcomp/releases/tag/v1.9.0) |
+| 🟢 Stable | 1.9.1 | [Download](https://github.com/ShyVortex/tlou-reduce-shadcomp/releases/tag/v1.9.1) |
 
 ## How It Works
 
